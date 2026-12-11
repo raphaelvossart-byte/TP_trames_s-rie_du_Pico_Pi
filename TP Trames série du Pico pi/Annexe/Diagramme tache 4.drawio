@@ -1,0 +1,82 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" version="29.1.1">
+  <diagram name="Page-1" id="5cbar1NIrTVFfxRwoOA7">
+    <mxGraphModel dx="936" dy="621" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="uEO0JNLHDmkx3PNiGPeC-5" edge="1" parent="1" source="uEO0JNLHDmkx3PNiGPeC-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="uEO0JNLHDmkx3PNiGPeC-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="414" y="200" />
+              <mxPoint x="414" y="200" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uEO0JNLHDmkx3PNiGPeC-1" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="Carte Pico Pi " vertex="1">
+          <mxGeometry height="100" width="100" x="364" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="h2Y810FY_ZNCT0A_eevJ-2" edge="1" parent="1" source="uEO0JNLHDmkx3PNiGPeC-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="uEO0JNLHDmkx3PNiGPeC-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uEO0JNLHDmkx3PNiGPeC-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Communication I2C" vertex="1">
+          <mxGeometry height="30" width="136" x="345" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="uEO0JNLHDmkx3PNiGPeC-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Communication UART" vertex="1">
+          <mxGeometry height="40" width="120" x="560" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="uEO0JNLHDmkx3PNiGPeC-14" edge="1" parent="1" source="uEO0JNLHDmkx3PNiGPeC-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="uEO0JNLHDmkx3PNiGPeC-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uEO0JNLHDmkx3PNiGPeC-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;Limite Affichage&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="120" x="130" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="uEO0JNLHDmkx3PNiGPeC-6" edge="1" parent="1" source="uEO0JNLHDmkx3PNiGPeC-1" style="endArrow=classic;html=1;rounded=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="uEO0JNLHDmkx3PNiGPeC-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="440" y="190" />
+              <mxPoint x="620" y="190" />
+            </Array>
+            <mxPoint x="390" y="270" as="sourcePoint" />
+            <mxPoint x="440" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uEO0JNLHDmkx3PNiGPeC-7" edge="1" parent="1" source="uEO0JNLHDmkx3PNiGPeC-1" style="endArrow=classic;html=1;rounded=0;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="uEO0JNLHDmkx3PNiGPeC-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="389" y="190" />
+              <mxPoint x="190" y="190" />
+            </Array>
+            <mxPoint x="390" y="260" as="sourcePoint" />
+            <mxPoint x="440" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uEO0JNLHDmkx3PNiGPeC-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Limite Debit Binaire =100kbit/s" vertex="1">
+          <mxGeometry height="60" width="147" x="340" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="uEO0JNLHDmkx3PNiGPeC-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;Affichange &quot;BTS CIEL&quot;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;durée = 5 secondes&lt;/div&gt;&lt;div&gt;(Déclanché par bouton)&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="152.5" x="113.75" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="uEO0JNLHDmkx3PNiGPeC-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;Limite Debit Binaire&lt;/div&gt;&lt;div&gt;&amp;nbsp;= 4800bit/s&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;envoie tout les 10ms&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;&lt;font face=&quot;Helvetica&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: transparent; font-style: normal; font-variant: normal; text-decoration: none; vertical-align: baseline; white-space: pre-wrap;&quot; id=&quot;docs-internal-guid-7a4143eb-7fff-9026-164c-d579c010da28&quot;&gt;bit de start, 8 bits de donnée, 1 bit de parité paire et 1 bit de stop&lt;/span&gt;&lt;/font&gt;&lt;/font&gt;&lt;span style=&quot;font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;&quot; id=&quot;docs-internal-guid-7a4143eb-7fff-9026-164c-d579c010da28&quot;&gt; &lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="210" x="560" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="uEO0JNLHDmkx3PNiGPeC-16" edge="1" parent="1" source="uEO0JNLHDmkx3PNiGPeC-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="uEO0JNLHDmkx3PNiGPeC-12">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="620" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uEO0JNLHDmkx3PNiGPeC-21" edge="1" parent="1" source="uEO0JNLHDmkx3PNiGPeC-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="uEO0JNLHDmkx3PNiGPeC-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uEO0JNLHDmkx3PNiGPeC-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Limites Bouton" vertex="1">
+          <mxGeometry height="30" width="146" x="340" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="uEO0JNLHDmkx3PNiGPeC-20" edge="1" parent="1" source="uEO0JNLHDmkx3PNiGPeC-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="uEO0JNLHDmkx3PNiGPeC-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uEO0JNLHDmkx3PNiGPeC-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Déclenchement de l&#39;Affichage I2C" vertex="1">
+          <mxGeometry height="60" width="120" x="353" y="500" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
